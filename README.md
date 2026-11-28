@@ -5,12 +5,10 @@
 ## 最新版本
 
 - 版本：1.2.0
-- 构建号：run229
-- commit：8d904d0c
-- APK：[app-release-run229.apk](./app-release-run229.apk)
+- APK：[app-release-1.2.0.apk](./app-release-1.2.0.apk)
 
 直接下载：  
-https://github.com/dormantxxy/PanClone-Releases/raw/main/app-release-run229.apk
+https://github.com/dormantxxy/PanClone-Releases/raw/main/app-release-1.2.0.apk
 
 ## 说明
 
