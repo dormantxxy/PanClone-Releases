@@ -5,13 +5,10 @@
 ## 最新版本
 
 - 版本：1.2.0
-- APK：[app-release-1.2.0.apk](./app-release-1.2.0.apk)
-
-直接下载：  
-https://github.com/dormantxxy/PanClone-Releases/raw/main/app-release-1.2.0.apk
+- APK：app-release-1.2.0.apk（见本仓库 Releases）
 
 ## 说明
 
 - APK 签名固定，可直接覆盖升级。
-- 每个版本保留独立 APK 文件，不覆盖历史文件。
+- APK 以 Releases 发布，每个版本保留独立附件。
 - 本仓库只发布 APK，不发布源码。
